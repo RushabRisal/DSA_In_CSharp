@@ -26,4 +26,10 @@ Imagine you own a library, where you have all the famous books of all kinds. You
 - It is also called as abstract data type
 - For example: array, list, queue, stack, etc.
 
+# What is Algorithm?
+###### Algorithm is a step-by-step instruction to accomplist a task or to solve the specific problem.
 
+### How it works?
+- Data from data structure is provided to the algorithm, let's consider the algorithm is responsible for finding out the even number.
+- The algorithm takes the structure as an input and carries series of steps to find out the even number.
+- After the guided instruction, algorithm finds out the even number and present to us. 
